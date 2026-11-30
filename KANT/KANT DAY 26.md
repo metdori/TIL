@@ -26,6 +26,7 @@
 - `<mark>` = 노란색 형광펜 표시
 - `<u>` = 밑줄 (underline)
 - `<img src="./images/luna.png" alt="내 사진" width="100">` = 이미지 삽입 (src=파일경로, alt=이미지 오류날 때 보이는 설명 글자, width=가로크기)
+- '<a href="https://ko.wikipedia.org/" target="_blank">' = target 링크 클릭 시 어디서 열지, _blank = 새 창, _self = 현재 창, _parent = 내부창에 있을 때 외부창, _top = 최상위 창
 - `<video src="https://test.mp4" width="600" autoplay muted loop></video>` = 동영상 삽입 (autoplay=자동재생, muted=음소거로 재생, loop=무한반복)
 - `<ol type="i">` = 순서 목록 감싸는 태그 ( type="1" 숫자1~ ,type="a" 영어a~ , type="i" 로마숫자 i~ ) ordered list
 - `<ul>` = 순서 목록 감싸는 태그, 글머리 기호(●)로 표시
