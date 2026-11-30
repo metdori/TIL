@@ -32,3 +32,10 @@
 | DAY 17 | Docker & postgreSQL | `yaml`, `ALTER`, `REFERENCES` | [Link](<KANT/KANT DAY 17.md>) |
 | DAY 18 | Docker & postgreSQL | `CHECK`, `UNION`, `JOIN` | [Link](<KANT/KANT DAY 18.md>) |
 | DAY 19 | PostgreSQL & psycopg | `RETURNING`, `UPDATE`, `SET` | [Link](<KANT/KANT DAY 19.md>) |
+| DAY 20 | NumPy & Pandas | `array`, `zip`, `spend` | [Link](<KANT/KANT DAY 20.md>) |
+| DAY 21 | NumPy & Pandas | `matplotmib`, `seaborn`, `loc` | [Link](<KANT/KANT DAY 21.md>) |
+| DAY 22 | NumPy & Pandas | `fig`, `ax`, `scatter` | [Link](<KANT/KANT DAY 22.md>) |
+| DAY 23 | NumPy & Pandas | `RETURNING`, `UPDATE`, `SET` | [Link](<KANT/KANT DAY 23.md>) |
+| DAY 24 | NumPy & Pandas | `LinearRegression`, `mae`, `mse` | [Link](<KANT/KANT DAY 24.md>) |
+| DAY 25 | NumPy & Pandas | `KNeighborsClassifier`, `train_test_split`, `StandardScaler` | [Link](<KANT/KANT DAY 25.md>) |
+| DAY 26 | Html | `<head>`, `<body>`, `<main>` | [Link](<KANT/KANT DAY 26.md>) |
