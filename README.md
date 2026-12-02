@@ -40,3 +40,4 @@
 | DAY 25 | NumPy & Pandas | `KNeighborsClassifier`, `train_test_split`, `StandardScaler` | [Link](<KANT/KANT DAY 25.md>) |
 | DAY 26 | Html | `<head>`, `<body>`, `<main>` | [Link](<KANT/KANT DAY 26.md>) |
 | DAY 27 | Html | `CSS`, `grid`, `<div>` | [Link](<KANT/KANT DAY 27.md>) |
+| DAY 28 | Html & Java script | `<script>`, `let`, `console.log()` | [Link](<KANT/KANT DAY 28.md>) |
