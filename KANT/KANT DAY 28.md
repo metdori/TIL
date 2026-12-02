@@ -1,4 +1,4 @@
-# KANT 28
+# KANT DAY 28
 
 - Javascript : HTML 웹브라우저에서 실행하는 유일한 프로그램 언어
 - Google V8 엔진 - 실행속도, 최적화 / Web Browser
