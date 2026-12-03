@@ -33,6 +33,7 @@
 - `console.log(10 % 3)` = % = 나머지값 출력 -> 1, * = 곱셈, / = 나눗셈, ** = 거듭제곱
 - `console.log(10 / 0)` = 무한대 출력 -> Infinity
 ---
+- if 조건문
 ```js
 const score2 = 87;
 
@@ -47,7 +48,7 @@ if (score2 >= 90) {
 }
 console.log(`${score2}점은 ${grade}등급`);
 ```
-- if 조건문
+- switch 조건문 = if 조건문과 비슷하지만 case 로 여러 경우와 비교 가능, else 대신 default
 ```js
 switch (day) {
   case "토":
@@ -58,15 +59,14 @@ switch (day) {
     console.log("평일");
 }
 ```
-- switch 조건문 = if 조건문과 비슷하지만 case 로 여러 경우와 비교 가능, else 대신 default
-
+- 삼항 연산자 = 조건 참이면 ? 뒤에 값, 거짓이면 : 뒤에 값을 선택
 ```js
 const age2 = 18;
 
 const label = age2 >= 20 ? "성인" : "미성년";
 console.log(label);
 ```
-- 삼항 연산자 = 조건 참이면 ? 뒤에 값, 거짓이면 : 뒤에 값을 선택
+- 논리 연산자 = 여러 조건을 합치거나 참, 거짓을 뒤집는 기호. && = AND, || = OR, ! = NOT
 ```js
 const isMember = true,
   hasCoupon = false;
@@ -75,20 +75,20 @@ console.log(isMember && hasCoupon); // AND 조건 false
 console.log(isMember || hasCoupon); // OR 조건 true
 console.log(!isMember); // Not true = false
 ```
-- 논리 연산자 = 여러 조건을 합치거나 참, 거짓을 뒤집는 기호. && = AND, || = OR, ! = NOT
+- 반복문
 ```js
 for (초기 시작값; 종료조건; 증감) {
       반복 로직
 }
 ```
-- 반복문
+- 배열에서 하나씩 꺼내는 for of 반복문
 ```js
 const fruits = ["사과", "바나나", "귤"];
 for (const fruit of fruits) {
   console.log(fruit);
 }
 ```
-- 배열에서 하나씩 꺼내는 for of 반복문
+- a++ = 후위 증가, 나중에 증가 / ++a = 전위 증가, 먼저 증가 ( a--, --a 도 가능)
 ```js
 let a = 1;
 // a++; // a = a + 1;
@@ -100,7 +100,7 @@ let b = 1;
 console.log(++b); // 2
 console.log(b); // 2
 ```
-- a++ = 후위 증가, 나중에 증가 / ++a = 전위 증가, 먼저 증가 ( a--, --a 도 가능)
+
 
 
 
