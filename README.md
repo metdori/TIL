@@ -42,3 +42,4 @@
 | DAY 27 | Html | `CSS`, `grid`, `<div>` | [Link](<KANT/KANT DAY 27.md>) |
 | DAY 28 | Html & Java script | `<script>`, `let`, `console.log()` | [Link](<KANT/KANT DAY 28.md>) |
 | DAY 29 | Html & Java script | `Hoisting`, `Arrow Function`, `JSON` | [Link](<KANT/KANT DAY 29.md>) |
+| DAY 30 | Html & Java script | `DOM`, `Promise`, `async` | [Link](<KANT/KANT DAY 30.md>) |
