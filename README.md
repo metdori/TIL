@@ -43,3 +43,5 @@
 | DAY 28 | Html & Java script | `<script>`, `let`, `console.log()` | [Link](<KANT/KANT DAY 28.md>) |
 | DAY 29 | Html & Java script | `Hoisting`, `Arrow Function`, `JSON` | [Link](<KANT/KANT DAY 29.md>) |
 | DAY 30 | Html & Java script | `DOM`, `Promise`, `async` | [Link](<KANT/KANT DAY 30.md>) |
+| DAY 31 | React & TypeScript | `npm`, `Vite`, `TypeScript` | [Link](<KANT/KANT DAY 31.md>) |
+| DAY 32 | React & TypeScript | `props`, `useState`, `map` | [Link](<KANT/KANT DAY 32.md>) |
