@@ -46,3 +46,4 @@
 | DAY 31 | React & TypeScript | `npm`, `Vite`, `TypeScript` | [Link](<KANT/KANT DAY 31.md>) |
 | DAY 32 | React & TypeScript | `props`, `useState`, `map` | [Link](<KANT/KANT DAY 32.md>) |
 | DAY 33 | React & TypeScript | `useEffect`, `localStorage`, `fetch` | [Link](<KANT/KANT DAY 33.md>) |
+| DAY 36 | Next.js | `SSR`, `App Router`, `Dynamic Route` | [Link](<KANT/KANT DAY 36.md>) |
