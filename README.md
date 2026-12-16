@@ -48,3 +48,4 @@
 | DAY 33 | React & TypeScript | `useEffect`, `localStorage`, `fetch` | [Link](<KANT/KANT DAY 33.md>) |
 | DAY 36 | Next.js | `SSR`, `App Router`, `Dynamic Route` | [Link](<KANT/KANT DAY 36.md>) |
 | DAY 37 | Next.js & Supabase | `PostgreSQL`, `Server Action`, `useActionState` | [Link](<KANT/KANT DAY 37.md>) |
+| DAY 38 | Next.js & Supabase | `CRUD`, `revalidatePath`, `redirect` | [Link](<KANT/KANT DAY 38.md>) |
