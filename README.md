@@ -51,3 +51,5 @@
 | DAY 38 | Next.js & Supabase | `CRUD`, `revalidatePath`, `redirect` | [Link](<KANT/KANT DAY 38.md>) |
 | DAY 39 | Git & GitHub | `GitHub Flow`, `Pull Request`, `Issues` | [Link](<KANT/KANT DAY 39.md>) |
 | DAY 40 | Database | `ERD`, `IA`, `Wireframe` | [Link](<KANT/KANT DAY 40.md>) |
+| DAY 41 | Next.js & Supabase | `dayjs`, `AT TIME ZONE`, `pool.query` | [Link](<KANT/KANT DAY 41.md>) |
+| DAY 42 | Supabase & GitHub | `Storage`, `CONSTRAINT`, `Conflict` | [Link](<KANT/KANT DAY 42.md>) |
