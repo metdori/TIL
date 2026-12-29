@@ -53,3 +53,4 @@
 | DAY 40 | Database | `ERD`, `IA`, `Wireframe` | [Link](<KANT/KANT DAY 40.md>) |
 | DAY 41 | Next.js & Supabase | `dayjs`, `AT TIME ZONE`, `pool.query` | [Link](<KANT/KANT DAY 41.md>) |
 | DAY 42 | Supabase & GitHub | `Storage`, `CONSTRAINT`, `Conflict` | [Link](<KANT/KANT DAY 42.md>) |
+| DAY 43 | Database & Supabase | `1:N`, `Transaction`, `UX` | [Link](<KANT/KANT DAY 43.md>) |
